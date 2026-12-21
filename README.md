@@ -7,7 +7,7 @@
 
 ## Стек
 
-`React` · `TypeScript` · `JavaScript (ES6+)` · `Next.js` · `HTML5` · `CSS3` · `SCSS` · `BEM` · `Gulp` · `Vite` · `WordPress` · `WooCommerce` · `PHP` · `REST API` · `Git` · `Figma`
+`React` · `TypeScript` · `JavaScript (ES6+)` · `Next.js` · `HTML5` · `CSS3` · `SCSS` · `BEM` · `Gulp` · `Vite` · `WordPress` · `WooCommerce` · `PHP` · `OpenCart` · `Docker` · `REST API` · `Git` · `Figma`
 
 ## Что умею
 
@@ -15,20 +15,27 @@
 - Делаю кастомные темы WordPress с нуля: ACF Pro, Gutenberg-блоки, WooCommerce, собственные плагины.
 - Верстаю адаптивные кроссбраузерные интерфейсы по Figma: Flexbox, Grid, BEM, SCSS.
 - Интегрирую REST API и сторонние сервисы, обрабатываю состояния загрузки и ошибок.
+- Настраиваю обмен с 1С и автоматизацию импорта товаров, заказов и остатков.
 - Оптимизирую скорость и Core Web Vitals: lazy loading, современные форматы изображений, code splitting.
 
 ## Избранные проекты
 
 | Проект | Стек | Что внутри |
 |---|---|---|
+| [Строим вместе](https://stroivmeste.com) · [код](https://github.com/Acollit/Stroim-Vmeste) | Vite, SCSS, JavaScript, WordPress, WooCommerce, Docker | Интернет-магазин стройматериалов: каталог и AJAX-фильтры, корзина и checkout, личный кабинет, B2B, обмен с 1С, 14 автотестов |
+| [СОЗАР](https://sozar.org) · [код](https://github.com/Acollit/SOZAR) | Vite, SCSS, JavaScript, WordPress, Docker | Сайт Союза зоопарков и аквариумов России: 20 страниц, WP-тема с CPT «Программы» и «События», Docker-окружение |
+| [Полиротанг](https://polirotang.ru) · [код](https://github.com/Acollit/Polirotang) | Gulp, SCSS, JavaScript, OpenCart, PHP | Сайт производителя и интернет-магазин: 9 страниц, кастомная тема OpenCart `corsica`, модуль импорта/экспорта заказов |
+| [Биоэкопром](https://github.com/Acollit/Bioecoprom) | Gulp, SCSS, JavaScript, WordPress, ACF Pro, CF7 | Корпоративный сайт: 10 страниц и WordPress-тема с полями ACF, формами CF7 и галереей документов |
+| [Аврора-ИТ](https://avrora-it.ru) · [код](https://github.com/Acollit/Avrora-IT) | Gulp, SCSS, JavaScript | Лендинг ЛИМС «Луч»: 12 секций, слайдеры, галерея сертификатов, форма заявки |
 | [Labgors.ru](https://labgors.ru) · [код](https://github.com/Acollit/Labgors.ru) | Gulp, SCSS, JavaScript, WordPress | Корпоративный сайт «Лаборатория Городской Среды»: адаптивная вёрстка, интерактивные блоки, тема WordPress |
-| [Minoksidil](https://github.com/Acollit/Minoksidil) | Gulp, SCSS, JavaScript, WordPress | Сайт Minoxidillum: вёрстка, анимации, тема и плагин WordPress |
-| [HIRANK](https://github.com/Acollit/Hirank) | Gulp, SCSS, JavaScript | Лендинг электромонтажных работ: адаптив, модальные окна, формы |
+| [Minoxidillum](https://minoxidillum.pro) · [код](https://github.com/Acollit/Minoksidil) | Gulp, SCSS, JavaScript, WordPress, WooCommerce | Сайт и магазин Minoxidillum: вёрстка, анимации, тема и плагин WordPress |
+| [ZOO-MIR](https://zoo-mir.ru) · [код](https://github.com/Acollit/ZOO-MIR) | Gulp, SCSS, JavaScript | Сайт производителя кормов для животных: каталог, подбор корма, фильтры, адаптив |
+| [Дом из бруса](https://house.penowood.ru) · [код](https://github.com/Acollit/Penowood-House) | Gulp, SCSS, JavaScript | Корпоративный сайт Пеновской деревообрабатывающей фабрики |
+| [Лидер Плюс](https://gulp-lider-plus.vercel.app) · [код](https://github.com/Acollit/Lider-Plus) | Gulp, SCSS, JavaScript | Лендинг натяжных потолков: услуги, форма заявки, блоки оплаты и контактов |
+| [HIRANK](https://github.com/Acollit/Hirank) | Gulp, SCSS, JavaScript | Лендинг электромонтажных работ в Москве и МО: адаптив, модальные окна, формы |
 | [RA-SVET.PRO](https://github.com/Acollit/RA-SVET.PRO) | Gulp, SCSS, JavaScript, GSAP, Three.js | Сайт студии света: сложные визуальные эффекты и анимации |
-| [ZOO-MIR](https://zoo-mir.ru) · [код](https://github.com/Acollit/gulp-ZOO-MIR) | Gulp, SCSS, JavaScript | Сайт производителя кормов для животных: каталог, фильтры, адаптив |
-| [Дом из бруса](https://house.penowood.ru) · [код](https://github.com/Acollit/project_house.penowood) | Gulp, SCSS, JavaScript | Корпоративный сайт деревообрабатывающей фабрики |
-| [SNK-Stroy](https://github.com/Acollit/gulp-SNK-Stroy) | Gulp, SCSS, JavaScript, WordPress | Сайт строительной компании с темой WordPress |
-| [Авиабилеты](https://github.com/Acollit/gulp-AviaBilet) | Gulp, SCSS, JavaScript, WordPress | Лендинг сервиса авиабилетов с темой WordPress |
+
+Ещё проекты: [StroyLike53](https://github.com/Acollit/StroyLike53), [Привет, билет](https://github.com/Acollit/Privet-Bilet), [Parabola](https://github.com/Acollit/Parabola), [Vebcum](https://github.com/Acollit/Vebcum), [Bunker](https://github.com/Acollit/Bunker).
 
 ## Связаться
 
